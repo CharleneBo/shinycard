@@ -1,7 +1,7 @@
 import React from 'react';
-import Card from './components/Card';
+import Card from './features/cards/components/Card';
 import './App.css';
-import { cardData } from './data/cardData';
+import { cardData } from './features/cards/data/cardData';
 import Header from './components/Header';
 
 function App() {

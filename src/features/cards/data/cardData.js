@@ -1,8 +1,8 @@
 // cardData.js (in a new file, or directly in App.jsx)
-import cheep from '../assets/cheep.png';
-import cat from '../assets/magiccat.png';
-import shinyGif from '../assets/shiny.gif';
-import sparkleGif from '../assets/sparkle.gif'
+import cheep from '../../../assets/artworks/cheep.png';
+import cat from '../../../assets/artworks/magiccat.png';
+import shinyGif from '../../../assets/effects/shiny.gif';
+import sparkleGif from '../../../assets/effects/sparkle.gif'
 
 export const cardData = [
   {
